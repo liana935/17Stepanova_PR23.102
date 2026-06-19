@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E1"
+    tools:context=".MainActivity">
+
+    <!-- ============================================================
+         РЯД 1: КОРОВА (слева) и КУРИЦА (справа)
+         ============================================================ -->
+
+    <!-- КОРОВА -->
+    <ImageView
+        android:id="@+id/image_cow"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="4dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/cow"
+        app:layout_constraintEnd_toStartOf="@+id/image_chicken"
+        app:layout_constraintHeight_percent="0.30"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.45" />
+
+    <!-- КУРИЦА -->
+    <ImageView
+        android:id="@+id/image_chicken"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/chicken"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.30"
+        app:layout_constraintStart_toEndOf="@+id/image_cow"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.45" />
+
+    <!-- ============================================================
+         РЯД 2: КОШКА (слева) и УТКА (справа)
+         ============================================================ -->
+
+    <!-- КОШКА -->
+    <ImageView
+        android:id="@+id/image_cat"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="4dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/cat"
+        app:layout_constraintEnd_toStartOf="@+id/image_duck"
+        app:layout_constraintHeight_percent="0.30"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/image_cow"
+        app:layout_constraintWidth_percent="0.45" />
+
+    <!-- УТКА -->
+    <ImageView
+        android:id="@+id/image_duck"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/duck"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.30"
+        app:layout_constraintStart_toEndOf="@+id/image_cat"
+        app:layout_constraintTop_toBottomOf="@+id/image_chicken"
+        app:layout_constraintWidth_percent="0.45" />
+
+    <!-- ============================================================
+         РЯД 3: ОВЦА (слева) и СОБАКА (справа)
+         ============================================================ -->
+
+    <!-- ОВЦА -->
+    <ImageView
+        android:id="@+id/image_sheep"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="4dp"
+        android:layout_marginBottom="8dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/sheep"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/image_dog"
+        app:layout_constraintHeight_percent="0.30"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/image_cat"
+        app:layout_constraintWidth_percent="0.45" />
+
+    <!-- СОБАКА -->
+    <ImageView
+        android:id="@+id/image_dog"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/dog"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.30"
+        app:layout_constraintStart_toEndOf="@+id/image_sheep"
+        app:layout_constraintTop_toBottomOf="@+id/image_duck"
+        app:layout_constraintWidth_percent="0.45" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
